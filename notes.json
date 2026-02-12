@@ -1,0 +1,11 @@
+{
+    "notes": [
+        {
+            "id": 1,
+            "title": "Prima nota",
+            "content": "Ciao, questa \u00e8 la mia app di note.\nFunziona nella Powershell ed \u00e8 fighissima per questo!",
+            "created_at": "2026-02-04 18:30",
+            "updated_at": "2026-02-04 18:30"
+        }
+    ]
+}
